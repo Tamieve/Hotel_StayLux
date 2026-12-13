@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="StayLux - Encontre hospedagens incríveis e viva experiências inesquecíveis.">
+
+    <title>StayLux | Sua próxima viagem começa aqui</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <a href="#inicio" class="logo">Stay<span>Lux.</span></a>
+
+        <nav class="navbar">
+            <a href="#inicio">Início</a>
+            <a href="#destinos">Destinos</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#hoteis">Hospedagens</a>
+            <a href="#avaliacoes">Avaliações</a>
+            <a href="#sobre">Sobre nós</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="login-btn">Entrar</button>
+            <button class="register-btn">Criar conta</button>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- PÁGINA INICIAL -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow">EXPERIÊNCIAS EXTRAORDINÁRIAS</span>
+
+                <h1>
+                    O mundo é seu.<br>
+                    <span>Descubra novos destinos.</span>
+                </h1>
+
+                <p>
+                    Encontre hospedagens exclusivas e transforme
+                    cada viagem em uma experiência inesquecível.
+                </p>
+
+                <a href="#hoteis" class="hero-btn">
+                    Explorar hospedagens →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUSCA DE HOSPEDAGENS -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <div class="search-field">
+                    <label>DESTINO</label>
+                    <input type="text" placeholder="Para onde você vai?">
+                </div>
+
+                <div class="search-field">
+                    <label>CHECK-IN</label>
+                    <input type="date">
+                </div>
+
+                <div class="search-field">
+                    <label>CHECK-OUT</label>
+                    <input type="date">
+                </div>
+
+                <div class="search-field">
+                    <label>HÓSPEDES</label>
+
+                    <select>
+                        <option>1 hóspede</option>
+                        <option>2 hóspedes</option>
+                        <option>3 hóspedes</option>
+                        <option>4 hóspedes</option>
+                        <option>5 ou mais</option>
+                    </select>
+                </div>
+
+                <button class="search-btn">Buscar</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTINOS EM DESTAQUE -->
+
+        <section class="destinations" id="destinos">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">INSPIRAÇÃO PARA VIAJAR</span>
+
+                <h2>Destinos em destaque</h2>
+
+                <p>
+                    Descubra lugares que merecem estar na sua próxima viagem.
+                </p>
+
+            </div>
+
+            <div class="destination-grid">
+
+                <!-- DESTINO 1 -->
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Ilha tropical">
+
+                    <div class="destination-info">
+                        <h3>Maldivas</h3>
+                        <p>Paraísos sobre o mar</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 2 -->
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800" alt="Costa italiana">
+
+                    <div class="destination-info">
+                        <h3>Itália</h3>
+                        <p>Charme e romantismo</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 3 -->
+
+                <article class="destination-card">
+
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800" alt="Cidade iluminada">
+
+                    <div class="destination-info">
+                        <h3>Paris</h3>
+                        <p>Elegância em cada detalhe</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 4 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/pexels-bruno-carvalho-455906570-15956899.jpg" alt="Maceió - Alagoas">
+
+                    <div class="destination-info">
+                        <h3>Maceió</h3>
+                        <p>O mar de águas cristalinas</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 5 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/angraRj.jpg" alt="Angra dos Reis - RJ">
+
+                    <div class="destination-info">
+                        <h3>Angra dos Reis</h3>
+                        <p>Ilha inesquecível</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 6 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/joaoPe.jpg" alt="João Pessoa - PB">
+
+                    <div class="destination-info">
+                        <h3>João Pessoa</h3>
+                        <p>Um sonho de lugar</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 7 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/Andorra.jpg" alt="Andorra">
+
+                    <div class="destination-info">
+                        <h3>Andorra</h3>
+                        <p>Espetáculo de passeio</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 8 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/lisboa.jpg" alt="Lisboa">
+
+                    <div class="destination-info">
+                        <h3>Portugal</h3>
+                        <p>Romântico e acolhedor</p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTINO 9 -->
+
+                <article class="destination-card">
+
+                    <img src="./imagens/edimburgo.jpg" alt="Edimburgo">
+
+                    <div class="destination-info">
+                        <h3>Edimburgo</h3>
+                        <p>Uma cidade esplêndida</p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OFERTAS ESPECIAIS -->
+
+        <section class="offers" id="ofertas">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">OPORTUNIDADES EXCLUSIVAS</span>
+
+                <h2>Ofertas especiais</h2>
+
+                <p>
+                    Encontre hospedagens incríveis com condições especiais.
+                </p>
+
+            </div>
+
+            <div class="offers-grid">
+
+                <!-- OFERTA 1 -->
+
+                <article class="offer-card">
+
+                    <div class="offer-image">
+
+                        <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg" alt="Resort de luxo">
+
+                        <span class="discount">-25%</span>
+
+                    </div>
+
+                    <div class="offer-info">
+
+                        <span class="offer-location">MALDIVAS</span>
+
+                        <h3>Paradise Ocean Resort</h3>
+
+                        <p class="offer-description">
+                            Uma experiência inesquecível em um paraíso tropical.
+                        </p>
+
+                        <div class="offer-prices">
+                            <span class="old-price">R$ 1.200</span>
+                            <strong>R$ 900 <small>/ diária</small></strong>
+                        </div>
+
+                        <button class="offer-btn" onclick="verOferta('Paradise Ocean Resort')">
+                            Ver hospedagem →
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- OFERTA 2 -->
+
+                <article class="offer-card">
+
+                    <div class="offer-image">
+
+                        <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg" alt="Hotel de luxo">
+
+                        <span class="discount">-20%</span>
+
+                    </div>
+
+                    <div class="offer-info">
+
+                        <span class="offer-location">RIO DE JANEIRO</span>
+
+                        <h3>Grand Imperial Hotel</h3>
+
+                        <p class="offer-description">
+                            Conforto, sofisticação e uma vista espetacular.
+                        </p>
+
+                        <div class="offer-prices">
+                            <span class="old-price">R$ 850</span>
+                            <strong>R$ 680 <small>/ diária</small></strong>
+                        </div>
+
+                        <button class="offer-btn" onclick="verOferta('Grand Imperial Hotel')">
+                            Ver hospedagem →
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- OFERTA 3 -->
+
+                <article class="offer-card">
+
+                    <div class="offer-image">
+
+                        <img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg" alt="Hotel moderno">
+
+                        <span class="discount">-30%</span>
+
+                    </div>
+
+                    <div class="offer-info">
+
+                        <span class="offer-location">PORTUGAL</span>
+
+                        <h3>Lisbon Royal Palace</h3>
+
+                        <p class="offer-description">
+                            Viva o charme português com uma hospedagem exclusiva.
+                        </p>
+
+                        <div class="offer-prices">
+                            <span class="old-price">R$ 700</span>
+                            <strong>R$ 490 <small>/ diária</small></strong>
+                        </div>
+
+                        <button class="offer-btn" onclick="verOferta('Lisbon Royal Palace')">
+                            Ver hospedagem →
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOSPEDAGENS MAIS RESERVADAS -->
+
+        <section class="popular-hotels" id="mais-reservados">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">PREFERIDOS DOS VIAJANTES</span>
+
+                <h2>Hospedagens mais reservadas</h2>
+
+                <p>
+                    Descubra os hotéis que estão conquistando nossos viajantes.
+                </p>
+
+            </div>
+
+            <div class="popular-grid">
+
+                <!-- HOTEL POPULAR 1 -->
+
+                <article class="popular-card">
+
+                    <div class="popular-image">
+
+                        <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg" alt="Resort de luxo com piscina">
+
+                        <span class="popular-badge">★ MAIS RESERVADO</span>
+
+                    </div>
+
+                    <div class="popular-info">
+
+                        <span class="popular-location">MALDIVAS</span>
+
+                        <h3>Ocean Paradise Resort</h3>
+
+                        <div class="popular-rating">
+                            <span>★★★★★</span>
+                            <strong>4.9</strong>
+                            <small>(328 avaliações)</small>
+                        </div>
+
+                        <p>
+                            Uma experiência exclusiva em um cenário paradisíaco.
+                        </p>
+
+                        <div class="popular-footer">
+
+                            <div>
+                                <small>A partir de</small>
+                                <strong>R$ 1.150</strong>
+                                <small>/ diária</small>
+                            </div>
+
+                            <button onclick="verHotelPopular('Ocean Paradise Resort')">
+                                Explorar →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HOTEL POPULAR 2 -->
+
+                <article class="popular-card">
+
+                    <div class="popular-image">
+
+                        <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg" alt="Hotel elegante">
+
+                        <span class="popular-badge">★ FAVORITO</span>
+
+                    </div>
+
+                    <div class="popular-info">
+
+                        <span class="popular-location">PARIS, FRANÇA</span>
+
+                        <h3>Le Grand Royal Hotel</h3>
+
+                        <div class="popular-rating">
+                            <span>★★★★★</span>
+                            <strong>4.8</strong>
+                            <small>(246 avaliações)</small>
+                        </div>
+
+                        <p>
+                            Elegância e sofisticação no coração de Paris.
+                        </p>
+
+                        <div class="popular-footer">
+
+                            <div>
+                                <small>A partir de</small>
+                                <strong>R$ 980</strong>
+                                <small>/ diária</small>
+                            </div>
+
+                            <button onclick="verHotelPopular('Le Grand Royal Hotel')">
+                                Explorar →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HOTEL POPULAR 3 -->
+
+                <article class="popular-card">
+
+                    <div class="popular-image">
+
+                        <img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg" alt="Hotel tropical">
+
+                        <span class="popular-badge">★ DESTAQUE</span>
+
+                    </div>
+
+                    <div class="popular-info">
+
+                        <span class="popular-location">RIO DE JANEIRO</span>
+
+                        <h3>Blue Ocean Resort</h3>
+
+                        <div class="popular-rating">
+                            <span>★★★★★</span>
+                            <strong>4.9</strong>
+                            <small>(412 avaliações)</small>
+                        </div>
+
+                        <p>
+                            Descanso, natureza e conforto em um só lugar.
+                        </p>
+
+                        <div class="popular-footer">
+
+                            <div>
+                                <small>A partir de</small>
+                                <strong>R$ 790</strong>
+                                <small>/ diária</small>
+                            </div>
+
+                            <button onclick="verHotelPopular('Blue Ocean Resort')">
+                                Explorar →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO DE HOSPEDAGENS -->
+
+        <section class="hotels" id="hoteis">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">SELEÇÃO ESPECIAL</span>
+
+                <h2>Hospedagens incríveis</h2>
+
+                <p>
+                    Os lugares perfeitos para descansar e viver novas experiências.
+                </p>
+
+            </div>
+
+            <div class="hotel-grid" id="hotel-list">
+                <!-- Os hotéis serão adicionados pelo JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- AVALIAÇÕES DOS HÓSPEDES -->
+
+        <section class="testimonials" id="avaliacoes">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">EXPERIÊNCIAS REAIS</span>
+
+                <h2>O que nossos hóspedes dizem</h2>
+
+                <p>
+                    Histórias de viagens inesquecíveis começam com uma boa hospedagem.
+                </p>
+
+            </div>
+
+            <div class="testimonial-grid">
+
+                <!-- AVALIAÇÃO 1 -->
+
+                <article class="testimonial-card">
+
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p class="testimonial-comment">
+                        "Uma experiência simplesmente maravilhosa!
+                        O hotel superou todas as minhas expectativas.
+                        Atendimento impecável e uma vista incrível."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg" alt="Foto de Mariana">
+
+                        <div>
+                            <h3>Mariana Costa</h3>
+                            <span>São Paulo, Brasil</span>
+                        </div>
+
+                    </div>
+
+                    <span class="verified">✓ Hóspede verificado</span>
+
+                </article>
+
+
+                <!-- AVALIAÇÃO 2 -->
+
+                <article class="testimonial-card">
+
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p class="testimonial-comment">
+                        "Minha viagem para Portugal foi perfeita.
+                        Encontrei uma hospedagem maravilhosa e
+                        todo o processo foi muito fácil."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg" alt="Foto de Rafael">
+
+                        <div>
+                            <h3>Rafael Martins</h3>
+                            <span>Curitiba, Brasil</span>
+                        </div>
+
+                    </div>
+
+                    <span class="verified">✓ Hóspede verificado</span>
+
+                </article>
+
+
+                <!-- AVALIAÇÃO 3 -->
+
+                <article class="testimonial-card">
+
+                    <div class="testimonial-stars">★★★★★</div>
+
+                    <p class="testimonial-comment">
+                        "O StayLux tornou minha viagem muito mais
+                        especial. Encontrei um resort incrível,
+                        com conforto, beleza e tranquilidade."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg" alt="Foto de Camila">
+
+                        <div>
+                            <h3>Camila Oliveira</h3>
+                            <span>Belo Horizonte, Brasil</span>
+                        </div>
+
+                    </div>
+
+                    <span class="verified">✓ Hóspede verificado</span>
+
+                </article>
+
+            </div>
+
+
+            <div class="testimonial-summary">
+
+                <div class="summary-stars">★★★★★</div>
+
+                <strong>4,9 de 5</strong>
+
+                <span>Experiência de excelência</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE A STAYLUX -->
+
+        <section class="about" id="sobre">
+
+            <div>
+
+                <span class="eyebrow">SOBRE A STAYLUX</span>
+
+                <h2>Viajar é colecionar momentos.</h2>
+
+                <p>
+                    A StayLux nasceu para aproximar você de experiências
+                    extraordinárias, conectando viajantes a hospedagens
+                    que tornam cada destino especial.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+    <div class="newsletter-content">
+        <span class="newsletter-tag">FIQUE POR DENTRO</span>
+
+        <h2>Viaje mais. Descubra mais.</h2>
+
+        <p>
+            Cadastre seu e-mail e receba ofertas exclusivas,
+            destinos incríveis e novidades do StayLux.
+        </p>
+
+        <form id="newsletter-form">
+            <input
+                type="email"
+                id="newsletter-email"
+                placeholder="Digite seu melhor e-mail"
+                required
+            >
+
+            <button type="submit">
+                Quero receber ofertas
+            </button>
+        </form>
+
+        <p id="newsletter-message"></p>
+    </div>
+</section>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">Stay<span>Lux.</span></a>
+
+        <p>© 2026 StayLux. Projeto demonstrativo de portfólio.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
